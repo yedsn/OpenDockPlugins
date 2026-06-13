@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-06-13T10:00:00Z",
+  "plugins": [
+    {
+      "id": "external-demo",
+      "name": "External Demo",
+      "version": "0.1.0",
+      "category": "demo",
+      "description": "Demo external plugin outside plugins/.system.",
+      "permissions": [
+        "workspace:read",
+        "plugin-data:read"
+      ],
+      "author": "opendock",
+      "tags": [
+        "demo"
+      ],
+      "minAppVersion": "0.1.0",
+      "verified": true
+    },
+    {
+      "id": "tool-type-demo",
+      "name": "Tool Type Demo",
+      "version": "0.1.0",
+      "category": "demo",
+      "description": "Demo plugin that contributes a custom open tool type.",
+      "permissions": [
+        "workspace:read",
+        "opener:diagram"
+      ],
+      "author": "opendock",
+      "tags": [
+        "demo",
+        "tool-type"
+      ],
+      "minAppVersion": "0.1.0",
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "tool-type-demo",
+  "name": "Tool Type Demo",
+  "version": "0.1.0",
+  "category": "demo",
+  "description": "Demo plugin that contributes a custom open tool type.",
+  "permissions": ["workspace:read", "opener:diagram"],
+  "entries": {
+    "ui": "ui/ToolTypeDemoPanel.vue",
+    "frontend": "plugin.ts"
+  },
+  "dataNamespace": "tool-type-demo",
+  "toolTypes": [
+    {
+      "type": "Diagram Tool",
+      "collectionTypes": ["文件集合", "插件集合"],
+      "itemTypes": ["文件", "插件资源", "Diagram Spec"]
+    }
+  ],
+  "itemTypes": [
+    {
+      "type": "Diagram Spec",
+      "label": "图表规格",
+      "valueLabel": "图表源文件或规格 ID",
+      "valuePlaceholder": "例如 D:\\diagrams\\flow.drawio 或 diagram://order-flow",
+      "fields": [
+        { "key": "renderer", "label": "渲染器", "placeholder": "drawio / mermaid / plantuml", "required": true },
+        { "key": "layout", "label": "布局参数", "placeholder": "例如 left-to-right", "required": false }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "external-demo",
+  "name": "External Demo",
+  "version": "0.1.0",
+  "category": "demo",
+  "description": "Demo external plugin outside plugins/.system.",
+  "permissions": ["workspace:read", "plugin-data:read"],
+  "entries": {
+    "ui": "ui/ExternalDemoPanel.vue",
+    "frontend": "plugin.ts"
+  },
+  "dataNamespace": "external-demo",
+  "toolTypes": [
+    {
+      "type": "Demo Tool",
+      "collectionTypes": ["插件集合"],
+      "itemTypes": ["插件资源"]
+    }
+  ]
+}
